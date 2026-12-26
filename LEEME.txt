@@ -1,0 +1,26 @@
+PROYECTO INTEGRADOR - ECOTECH MARKET
+====================================
+
+1. Abra index.html en un navegador actualizado.
+2. Se recomienda contar con conexión a internet para cargar Bootstrap CDN, Google Maps y el video de muestra.
+3. Navegue por Inicio, Catálogo, Registro y Conócenos.
+4. El formulario valida nombre, correo, teléfono, área de interés y aceptación. No envía ni almacena datos.
+5. El catálogo permite filtrar los productos mientras se escribe.
+6. El mapa muestra una ubicación de referencia en Toluca. EcoTech Market es una organización ficticia.
+7. El video es un recurso demostrativo externo. El audio WAV está incluido localmente.
+
+ESTRUCTURA
+- index.html
+- catalogo.html
+- registro.html
+- multimedia.html
+- css/styles.css
+- js/main.js
+- images/
+- multimedia/
+
+PUBLICACIÓN
+Para publicar: suba el contenido de esta carpeta a un repositorio GitHub y active Settings > Pages > Deploy from a branch > main > /(root), o arrastre la carpeta a Netlify Drop. Copie la URL real generada y agréguela al documento Word.
+
+IMPORTANTE PARA LA ENTREGA
+Las capturas de pantalla deben tomarse en su equipo con la fecha y hora de Windows visibles. El documento Word contiene espacios identificados para insertar esas evidencias. No se han simulado capturas ni una URL de publicación.
